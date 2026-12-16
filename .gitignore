@@ -16,6 +16,10 @@ game-show/
 
 # Credentials & user data
 users.json
+.ssh/
+.env
+.env.*
+!.env.example
 
 # OS / editor
 .DS_Store
